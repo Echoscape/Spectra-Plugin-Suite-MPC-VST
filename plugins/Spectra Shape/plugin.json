@@ -1,0 +1,17 @@
+{
+  "name": "Spectra Shape",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.2.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "ELu0",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/spectra-shape-arm32.so",
+  "file64": "VST/spectra-shape-arm64.so",
+  "description": "Spectral shaper: tilt, contrast, blur (time smear), spectral gate, tame, warp, frequency shift and brick-wall cuts.",
+  "author": "ECHOSCAPE",
+  "url": "",
+  "license": "MIT"
+}

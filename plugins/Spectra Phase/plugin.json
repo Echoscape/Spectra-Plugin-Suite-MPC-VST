@@ -1,0 +1,17 @@
+{
+  "name": "Spectra Phase",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.2.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EZdh",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/spectra-phase-arm32.so",
+  "file64": "VST/spectra-phase-arm64.so",
+  "description": "Frequency-domain phaser: a comb of notches in octave spacing that rises or falls forever (barber-pole) or sweeps, synced to tempo, with stereo spread and phase smear.",
+  "author": "ECHOSCAPE",
+  "url": "",
+  "license": "MIT"
+}

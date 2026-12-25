@@ -1,0 +1,17 @@
+{
+  "name": "Spectra Resynth",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.2.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EnoA",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/spectra-resynth-arm32.so",
+  "file64": "VST/spectra-resynth-arm64.so",
+  "description": "Spectral resynthesis: XY morph between envelope/structure and whisper/robot phase, formant-preserving pitch shift, formant shift, partials filter and freeze.",
+  "author": "ECHOSCAPE",
+  "url": "",
+  "license": "MIT"
+}

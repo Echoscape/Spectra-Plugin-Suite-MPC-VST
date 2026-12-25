@@ -1,0 +1,17 @@
+{
+  "name": "Spectra Verb",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.2.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "EQ8Z",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/spectra-verb-arm32.so",
+  "file64": "VST/spectra-verb-arm64.so",
+  "description": "Spectral reverb: per-frequency decay with damping, bloom, octave/fifth shimmer, freeze, tone, width and ducking.",
+  "author": "ECHOSCAPE",
+  "url": "",
+  "license": "MIT"
+}
